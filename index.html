@@ -8,7 +8,6 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
     />
-    <link href="https://fonts.googleapis.com" rel="stylesheet" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <style>
       * {
@@ -17,8 +16,13 @@
         box-sizing: border-box;
       }
 
-      body {
-        font-family: "Poppins";
+      @font-face {
+            font-family: "Poppins-Regular";
+            src: url("fonts/Poppins-Regular.woff2");
+        }
+
+        body {
+        font-family: "Poppins-Regular", sans-serif;
         background-color: #f8fafc;
         color: #334155;
         height: 100vh;
@@ -49,6 +53,7 @@
         color: #eb2f2f;
         margin-bottom: 12px;
         font-weight: 700;
+        font-family: "Poppins-Regular", sans-serif;
       }
 
       .status-tag {
